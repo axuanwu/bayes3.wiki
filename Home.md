@@ -1,5 +1,6 @@
 Welcome to the bayes3 wiki!
-目录：
+
+#### 目录：
 
 1. [项目说明](https://github.com/axuanwu/bayes3/wiki/%E9%A1%B9%E7%9B%AE%E8%AF%B4%E6%98%8E)
 1. [评测记录与相应修改](https://github.com/axuanwu/bayes3/wiki/%E6%89%93%E5%88%86%E4%B8%8E%E4%BF%AE%E6%94%B9%E8%AE%B0%E5%BD%95)
